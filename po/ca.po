@@ -15,8 +15,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gnome-games\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-mahjongg/issues/\n"
-"POT-Creation-Date: 2026-03-18 18:43+0000\n"
-"PO-Revision-Date: 2026-03-18 20:16+0100\n"
+"POT-Creation-Date: 2026-10-06 21:00+0000\n"
+"PO-Revision-Date: 2026-11-13 21:42+0100\n"
 "Last-Translator: maite guix <maite.guix@me.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
 "Language: ca\n"
@@ -89,11 +89,15 @@ msgstr "El Mahjongg en tema clar"
 msgid "Mahjongg in Dark Style"
 msgstr "El Mahjongg en tema fosc"
 
+#: data/org.gnome.Mahjongg.metainfo.xml.in.in:191
+msgid "The Mahjongg Team"
+msgstr "L'equip del Mahjongg"
+
 #: data/ui/menu.ui:8 data/ui/score-dialog.ui:104 src/gnome-mahjongg.vala:180
 msgid "_New Game"
 msgstr "Partida _nova"
 
-#: data/ui/menu.ui:12 data/ui/pause-overlay.ui:49
+#: data/ui/menu.ui:12 data/ui/pause-overlay.ui:45
 msgid "_Restart Game"
 msgstr "_Reinicia la partida"
 
@@ -228,15 +232,15 @@ msgstr "_Dreceres de teclat"
 msgid "_About Mahjongg"
 msgstr "_Quant al Mahjongg"
 
-#: data/ui/pause-overlay.ui:24
+#: data/ui/pause-overlay.ui:20
 msgid "Paused"
 msgstr "Aturat"
 
-#: data/ui/pause-overlay.ui:38
+#: data/ui/pause-overlay.ui:34
 msgid "Re_sume Game"
 msgstr "Re_prèn la partida"
 
-#: data/ui/pause-overlay.ui:60 data/ui/score-dialog.ui:119
+#: data/ui/pause-overlay.ui:56 data/ui/score-dialog.ui:119
 #: src/gnome-mahjongg.vala:178
 msgid "_Quit"
 msgstr "_Surt"
@@ -453,7 +457,7 @@ msgstr "Voleu canviar la disposició?"
 msgid "This will end your current game."
 msgstr "Això acabarà amb la vostra partida actual."
 
-#: src/gnome-mahjongg.vala:237 src/score-dialog.vala:328
+#: src/gnome-mahjongg.vala:237 src/score-dialog.vala:324
 msgid "_Cancel"
 msgstr "_Cancel·la"
 
@@ -483,15 +487,15 @@ msgstr "Disposicions per"
 msgid "Layout: %s"
 msgstr "Disposició: %s"
 
-#: src/score-dialog.vala:323
+#: src/score-dialog.vala:319
 msgid "Clear All Scores?"
 msgstr "Voleu netejar totes les puntuacions?"
 
-#: src/score-dialog.vala:324
+#: src/score-dialog.vala:320
 msgid "This will clear every score for every layout."
 msgstr "Això netejarà totes les puntuacions per a cada disposició."
 
-#: src/score-dialog.vala:329
+#: src/score-dialog.vala:325
 msgid "Clear All"
 msgstr "Neteja"
 
