@@ -51,6 +51,14 @@
     <control>touch</control>
   </supports>
   <releases>
+    <release version="51.2" date="2026-12-08">
+      <description>
+        <p>
+          This release contains translation updates for Catalan, Catalan
+          (Valencian) and Norwegian Nynorsk.
+        </p>
+      </description>
+    </release>
     <release version="51.1" date="2026-09-20">
       <description>
         <p>This release contains the following improvements:</p>
